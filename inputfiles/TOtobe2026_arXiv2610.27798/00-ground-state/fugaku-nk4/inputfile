@@ -1,0 +1,60 @@
+&calculation
+ theory='dft', yn_dc='n'
+/
+&control
+ sysname='Si', yn_restart='n', write_gs_restart_data='wfn'
+/
+&units
+ unit_system='a.u.'
+/
+&system
+ yn_periodic='y', yn_symmetry='yyn'
+ al=10.26d0,10.26d0,10.26d0
+ nstate=32, nelec=32, nelem=1, natom=8
+/
+&pseudo
+ izatom(1)=14, file_pseudo(1)='../../pseudo/Si_rps.dat'
+ lmax_ps(1)=2, lloc_ps(1)=2
+/
+&functional
+ xc='hse06', exx_pre_scf_threshold=0d0
+ yn_hse_wannier='n', hse_block_rows=1
+ hse_fft_layout='strided', yn_hse_profile='y'
+ hse_sr_tolerance=0d0
+/
+&rgrid
+ num_rgrid=12,12,12
+/
+&kgrid
+ num_kgrid=4,4,4
+/
+&tgrid
+ nt=1, dt=0.16d0
+/
+&scf
+ method_init_wf='random', nscf_init_no_diagonal=0
+ ncg=4, nscf=1000, threshold=1d-8
+/
+&emfield
+ trans_longi='tr', ae_shape1='impulse'
+ e_impulse=1d-4, epdir_re1=0d0,0d0,1d0
+/
+&analysis
+ out_rt_energy_step=1, nenergy=1000, de=0.001d0
+/
+&atomic_coor
+ 'Si' 0 0 0 1
+ 'Si' 2.565 2.565 2.565 1
+ 'Si' 5.13 0 5.13 1
+ 'Si' 0 5.13 5.13 1
+ 'Si' 5.13 5.13 0 1
+ 'Si' 7.695 2.565 7.695 1
+ 'Si' 2.565 7.695 7.695 1
+ 'Si' 7.695 7.695 2.565 1
+/
+&parallel
+ nproc_k=4, nproc_ob=1, nproc_rgrid=1,1,1
+/
+&propagation
+ propagator='hse_taylor4', yn_predictor_corrector='y'
+/

@@ -1,0 +1,785 @@
+{
+  "paper": "https://doi.org/10.48550/arXiv.2610.27798",
+  "engine": "SALMON 2.2.2 development extensions (October 2026)",
+  "units": {
+    "length": "bohr",
+    "time": "atomic_unit",
+    "energy": "hartree",
+    "laser_intensity": "W/cm2"
+  },
+  "structure": "Si conventional cubic diamond cell, 8 atoms, side 10.26 bohr",
+  "normalization": "Only directory_read_data and file_pseudo paths changed; all other input values retained. Original input SHA-256 values identify the archived originals.",
+  "cases": [
+    {
+      "case": "01-predictor/ace",
+      "paper_location": "Figs. 1\u20133",
+      "source": "work/si-k444-paper-laser-20261007/ace/inputfile",
+      "original_input_sha256": "0ec13590230a3b7746fade7d69243193b49810df91e51662d565e55f876017ca",
+      "published_input_sha256": "866229f7a3cddf0587fe8a6f06a160160b4a4f2ff7b9f0ce826692c60d7ef465",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "strict",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "",
+      "historical_executable_sha256": "455351b1ab0384667f4eaed3d4a455c08951ad57834d51a3a9d0ed4f056aaf90"
+    },
+    {
+      "case": "01-predictor/learned-K2",
+      "paper_location": "Figs. 1\u20133",
+      "source": "work/si-k444-paper-taylor-patterns-20261007/learned-k2/inputfile",
+      "original_input_sha256": "2c957f4514fe5d26435e03ad6d82cd329a5f4bbeb0492a5d77ff83775f37c0e7",
+      "published_input_sha256": "e9bb2177c94fc61a522043ece2919d460787034cdb24d879fc060ddc0327d0aa",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "This validation series uses the recorded common 192-step warmup, rather than the later automatic 80-step default.",
+      "historical_executable_sha256": "455351b1ab0384667f4eaed3d4a455c08951ad57834d51a3a9d0ed4f056aaf90"
+    },
+    {
+      "case": "01-predictor/learned-K4",
+      "paper_location": "Figs. 1\u20133",
+      "source": "work/si-k444-paper-taylor-patterns-20261007/learned-k4/inputfile",
+      "original_input_sha256": "e3022cf4a71e4b165a026bbf922ecbf31d09876a52ab79222ef6640ceacd230e",
+      "published_input_sha256": "53d4d6a28e2c43dd6fc70aa952255f8ba58b9492109754d2aa172332b0adb08e",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "This validation series uses the recorded common 192-step warmup, rather than the later automatic 80-step default.",
+      "historical_executable_sha256": "455351b1ab0384667f4eaed3d4a455c08951ad57834d51a3a9d0ed4f056aaf90"
+    },
+    {
+      "case": "01-predictor/learned-K8",
+      "paper_location": "Figs. 1\u20133",
+      "source": "work/si-k444-paper-taylor-patterns-20261007/learned-k8/inputfile",
+      "original_input_sha256": "9b0d0cd92954ec20adc5491559e3b2887a7e41d3b54536b0a88ff0ddb28b113d",
+      "published_input_sha256": "e4e4007a01e507c9d1ea93c43ddbbc1419b34d9b87a536936bd8181f54766842",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "This validation series uses the recorded common 192-step warmup, rather than the later automatic 80-step default.",
+      "historical_executable_sha256": "455351b1ab0384667f4eaed3d4a455c08951ad57834d51a3a9d0ed4f056aaf90"
+    },
+    {
+      "case": "01-predictor/learned-K12",
+      "paper_location": "Figs. 1\u20133",
+      "source": "work/si-k444-paper-taylor-patterns-20261007/learned-k12/inputfile",
+      "original_input_sha256": "64978c282fabb53ff14921868676ca0b64e6ddb6c122c61a814980ad033cf099",
+      "published_input_sha256": "ad03e55c671487e6c25f10bcc2b036122bf9beae6daabbae4c8a46e3b88d6a9e",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "This validation series uses the recorded common 192-step warmup, rather than the later automatic 80-step default.",
+      "historical_executable_sha256": "455351b1ab0384667f4eaed3d4a455c08951ad57834d51a3a9d0ed4f056aaf90"
+    },
+    {
+      "case": "01-predictor/learned-K16",
+      "paper_location": "Figs. 1\u20133",
+      "source": "work/si-k444-paper-taylor-patterns-20261007/learned-k16/inputfile",
+      "original_input_sha256": "33581d575d047a14ada274dfa079aef170b0e2391872739cd83d65ea0489ceff",
+      "published_input_sha256": "f30818782cf05c20863c9bb8457be2fa04be9116da6ec0cf4cd67f3285f4bc51",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "This validation series uses the recorded common 192-step warmup, rather than the later automatic 80-step default.",
+      "historical_executable_sha256": "455351b1ab0384667f4eaed3d4a455c08951ad57834d51a3a9d0ed4f056aaf90"
+    },
+    {
+      "case": "02-timing/strict-off",
+      "paper_location": "Table II",
+      "source": "calc2026/fugaku-paper-benchmarks-63ab85f16-20261013-v2/nk4-whole-step-complete-20261015-1710/results/dense-k4-step-timing-20261015/strict-off/inputfile",
+      "original_input_sha256": "7717efe14a140439bb8bafb8b3a6fbc530e7f2a56326601df991aba6d38f8f41",
+      "published_input_sha256": "6fd76ce16b2eb829cbebe451568c79b5d23964e49606fbecf14d5f7038cdecba",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "4c05144b48382480573ea61fb3c87b41fd2ad0417a614d6dba2f6268c9f5d3a1"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 12,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 3,
+      "factor_history": "strict",
+      "SALMON_EXX_FFT_ORBITS": 0,
+      "notes": ""
+    },
+    {
+      "case": "02-timing/learned-off",
+      "paper_location": "Table II",
+      "source": "calc2026/fugaku-paper-benchmarks-63ab85f16-20261013-v2/nk4-whole-step-complete-20261015-1710/results/dense-k4-step-timing-20261015/learned-off/inputfile",
+      "original_input_sha256": "179135487dc100ee914fe8c44fd4030b6f7932b928bae305d8e56b6cd8c9ee6a",
+      "published_input_sha256": "5ab1ba6834cd184a7ebbed175ec85657576c57bcac5edff0a54a2f5928238fe9",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "4c05144b48382480573ea61fb3c87b41fd2ad0417a614d6dba2f6268c9f5d3a1"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 12,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 3,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": 0,
+      "notes": ""
+    },
+    {
+      "case": "03-scaling/nk4-nodes3",
+      "paper_location": "Fig. 5(a), Appendix A; Nk4 also Table II; Nk16 also Fig. 4",
+      "source": "calc2026/fugaku-pairfft-scaling-20261019/inputs/nk4-nodes3/inputfile",
+      "original_input_sha256": "7717efe14a140439bb8bafb8b3a6fbc530e7f2a56326601df991aba6d38f8f41",
+      "published_input_sha256": "6fd76ce16b2eb829cbebe451568c79b5d23964e49606fbecf14d5f7038cdecba",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "4c05144b48382480573ea61fb3c87b41fd2ad0417a614d6dba2f6268c9f5d3a1"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 12,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 3,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": "pair",
+      "notes": "",
+      "historical_executable_sha256": "189de52cff4c27a489b7fcb782ecb442c381014db8af82e41c41fde8ca9317a7"
+    },
+    {
+      "case": "03-scaling/nk8-nodes20",
+      "paper_location": "Fig. 5(a), Appendix A; Nk4 also Table II; Nk16 also Fig. 4",
+      "source": "calc2026/fugaku-pairfft-scaling-20261019/inputs/nk8-nodes20/inputfile",
+      "original_input_sha256": "6ce067ae8fb3c9c9f1ebf51b2a3a9778b80450f966d83eaae236e100ed73147a",
+      "published_input_sha256": "6f6afbb406342e1c3a6ee55c19861a4ab08e378b9ce9f8cd603d60fbe2dd9b8d",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "1c05e286e517d5aa5da3c345703a8cc19ca53e3e104f576f63096250cdbdfa4e"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 80,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 20,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": "pair",
+      "notes": "",
+      "historical_executable_sha256": "189de52cff4c27a489b7fcb782ecb442c381014db8af82e41c41fde8ca9317a7"
+    },
+    {
+      "case": "03-scaling/nk16-nodes144",
+      "paper_location": "Fig. 5(a), Appendix A; Nk4 also Table II; Nk16 also Fig. 4",
+      "source": "calc2026/fugaku-pairfft-scaling-20261019/inputs/nk16-nodes144/inputfile",
+      "original_input_sha256": "7d4e2a08bba01485571ecc134a890eeaba6a738076374d20b015fe22a682b47c",
+      "published_input_sha256": "bb9fcf7b07d44065d9a533ea543702ae3089507ea1b476df19dcd61f090189fb",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "7cd94677ad6184bdb87e04abbdda6ccb9a0bb1f103054196b30237453989ced7"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 576,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 144,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": "pair",
+      "notes": "",
+      "historical_executable_sha256": "189de52cff4c27a489b7fcb782ecb442c381014db8af82e41c41fde8ca9317a7"
+    },
+    {
+      "case": "03-scaling/nk32-nodes1088",
+      "paper_location": "Fig. 5(a), Appendix A; Nk4 also Table II; Nk16 also Fig. 4",
+      "source": "calc2026/fugaku-pairfft-scaling-20261019/inputs/nk32-nodes1088/inputfile",
+      "original_input_sha256": "3e02d6bc9d472858e15ebef936b709b3b1be874fec3b076f91c61a5d38b6c4b1",
+      "published_input_sha256": "43cebd4cfd77ed5e321611f2f2bc0bd5be6ab7b9340974e7b18892ca3c4e7890",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "4a0ddf315c06dcc95b5ea1e88ab0f450191e6bff369de3fd49737eac7fb71475"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 4352,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 1088,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": "pair",
+      "notes": "",
+      "historical_executable_sha256": "189de52cff4c27a489b7fcb782ecb442c381014db8af82e41c41fde8ca9317a7"
+    },
+    {
+      "case": "03-scaling/nk16-nodes16",
+      "paper_location": "Fig. 4",
+      "source": "calc2026/fugaku-pairfft-scaling-20261019/inputs/nk16-nodes16/inputfile",
+      "original_input_sha256": "b84d26716f388fe955dc096a6fca656b534efc88475c15dd600f5cd1574dfcab",
+      "published_input_sha256": "0d151d9ead7741e547ee73ad08cf1a5bac733cafd333ba26edb42f894882cc6c",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "7cd94677ad6184bdb87e04abbdda6ccb9a0bb1f103054196b30237453989ced7"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 64,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 16,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": "pair",
+      "notes": "",
+      "historical_executable_sha256": "189de52cff4c27a489b7fcb782ecb442c381014db8af82e41c41fde8ca9317a7"
+    },
+    {
+      "case": "03-scaling/nk16-nodes36",
+      "paper_location": "Fig. 4",
+      "source": "calc2026/fugaku-pairfft-scaling-20261019/inputs/nk16-nodes36/inputfile",
+      "original_input_sha256": "67e0a8d4991138b3c100fbba81952cccca190e2c5b44181e9f124b99710f5f9c",
+      "published_input_sha256": "dc46b613b4f25eae515ab8d93b409848605ae448b398aa19df4470aaf5317c58",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "7cd94677ad6184bdb87e04abbdda6ccb9a0bb1f103054196b30237453989ced7"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 144,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 36,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": "pair",
+      "notes": "",
+      "historical_executable_sha256": "189de52cff4c27a489b7fcb782ecb442c381014db8af82e41c41fde8ca9317a7"
+    },
+    {
+      "case": "03-scaling/nk16-nodes72",
+      "paper_location": "Fig. 4",
+      "source": "calc2026/fugaku-pairfft-scaling-20261019/inputs/nk16-nodes72/inputfile",
+      "original_input_sha256": "d3dcb47f9282d0e14e48225d3b22cc85a1607edde0216003d9348fd8cb87ec8e",
+      "published_input_sha256": "547c038191dff4e16291643f09516b4006336c1a377ce210220c428b6ac62cd6",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "7cd94677ad6184bdb87e04abbdda6ccb9a0bb1f103054196b30237453989ced7"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 288,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 72,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": "pair",
+      "notes": "",
+      "historical_executable_sha256": "189de52cff4c27a489b7fcb782ecb442c381014db8af82e41c41fde8ca9317a7"
+    },
+    {
+      "case": "04-optical/nk4",
+      "paper_location": "Fig. 5(b)",
+      "source": "work/si-k444-nstate32-linear-optical-20261005/hse-linear/inputfile",
+      "original_input_sha256": "26dd7826dbe6eac43cd7ab1ec9a0d3cd380a39f4104570bf5782d4de36dcb7a4",
+      "published_input_sha256": "2ea88276b740a0e9875eaae4384bad1611b53517d3443bc6d239cfde0c48776d",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "Optical spectra use the same 5168-step (20 fs) current window; runtime layouts differ from the 160-step scaling series."
+    },
+    {
+      "case": "04-optical/nk8",
+      "paper_location": "Fig. 5(b)",
+      "source": "calc2026/fugaku-paper-benchmarks-63ab85f16-20261013-v2/nk8-on2-complete-20261016-1000/results/dense-k8-production-20261015/impulse-reuse1/production/inputfile",
+      "original_input_sha256": "1a2d6d9fee98bef516859e1060aea0dbd0e60729f0d526f7304078161f8c6687",
+      "published_input_sha256": "6e352d9caf159279adf7313a672affd229a4ee9fecd86aa99f09e3c78b958dd2",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "1c05e286e517d5aa5da3c345703a8cc19ca53e3e104f576f63096250cdbdfa4e"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 80,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": 1,
+      "notes": "Optical spectra use the same 5168-step (20 fs) current window; runtime layouts differ from the 160-step scaling series."
+    },
+    {
+      "case": "04-optical/nk16",
+      "paper_location": "Fig. 5(b)",
+      "source": "calc2026/fugaku-paper-benchmarks-63ab85f16-20261013-v2/nk16-dielectric-figures-20261015/raw/inputfile",
+      "original_input_sha256": "938a90fc222bf72505fc1c0cb776da0f48575d7cdb9d1da514c930fa61c44235",
+      "published_input_sha256": "a576197588462b655789a5e5fbeffd3f98f5320de3387440ee17deac55c48ff8",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "7cd94677ad6184bdb87e04abbdda6ccb9a0bb1f103054196b30237453989ced7"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 64,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": 1,
+      "notes": "Optical spectra use the same 5168-step (20 fs) current window; runtime layouts differ from the 160-step scaling series."
+    },
+    {
+      "case": "04-optical/nk32",
+      "paper_location": "Fig. 5(b)",
+      "source": "calc2026/fugaku-paper-benchmarks-63ab85f16-20261013-v2/nk32-complete-52348948-20261019/results/rt/inputfile",
+      "original_input_sha256": "d377207a474fe1d6403be89ef10dc48305cadc1deff162f53274cd6f27415216",
+      "published_input_sha256": "39a02d225e79fcbbe05fb0dc32cbf6d9f118fb8f3d7ebf4b4da6a73a5758fc83",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "4a0ddf315c06dcc95b5ea1e88ab0f450191e6bff369de3fd49737eac7fb71475"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 4352,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": 1,
+      "notes": "Optical spectra use the same 5168-step (20 fs) current window; runtime layouts differ from the 160-step scaling series."
+    },
+    {
+      "case": "05-laser/nk4",
+      "paper_location": "Fig. 6",
+      "source": "calc2026/kmesh-laser-response-20261020/sources/nk4/inputfile",
+      "original_input_sha256": "dfa6b183fcb8b50d9ad369a4f52e32ea75de1c3830fe4db1979e96b691a8bd4d",
+      "published_input_sha256": "e2cbac64dc9a5b24becb1be595e30f9dda602482599cd72b8a9d1f138fe6bf82",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "4c05144b48382480573ea61fb3c87b41fd2ad0417a614d6dba2f6268c9f5d3a1"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 12,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 3,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": "pair",
+      "notes": "",
+      "historical_executable_sha256": "189de52cff4c27a489b7fcb782ecb442c381014db8af82e41c41fde8ca9317a7"
+    },
+    {
+      "case": "05-laser/nk8",
+      "paper_location": "Fig. 6",
+      "source": "calc2026/kmesh-laser-response-20261020/sources/nk8/inputfile",
+      "original_input_sha256": "a82ca97ddff81a869ccba9de68c4820ba7ce7f4dfc0499f7429606eff285ab32",
+      "published_input_sha256": "103e0fa85dc331f763a4fc454c55854476120aa167d3e83f237e92632356a5bf",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "1c05e286e517d5aa5da3c345703a8cc19ca53e3e104f576f63096250cdbdfa4e"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 80,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 20,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": 1,
+      "notes": ""
+    },
+    {
+      "case": "05-laser/nk16",
+      "paper_location": "Fig. 6",
+      "source": "calc2026/kmesh-laser-response-20261020/sources/nk16/inputfile",
+      "original_input_sha256": "ef40017c3ac98f3c55f5e258550b08d42364baf3186cd1fae81660671040979f",
+      "published_input_sha256": "fef7e55884d2fd294f6b9bd6b6cdb78f23d0c204fe4403617e403169e18e88f8",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "7cd94677ad6184bdb87e04abbdda6ccb9a0bb1f103054196b30237453989ced7"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 64,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 16,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": 1,
+      "notes": ""
+    },
+    {
+      "case": "05-laser/nk32",
+      "paper_location": "Fig. 6",
+      "source": "calc2026/kmesh-laser-response-20261020/sources/nk32/inputfile",
+      "original_input_sha256": "41f0bf205df691ed55256d15d66331c4270b289e89fe895daa7b6476e9747af1",
+      "published_input_sha256": "d9afbe1e0d39fbc4634dba5f88fa632723b9edde2bc17f31f55930c1fb0b56b2",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "258a9c4bcde57f048bf245b2343f4de16f183665a6d84633cddfbb21d6583143"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 4352,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 1088,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": "pair",
+      "notes": "",
+      "historical_executable_sha256": "189de52cff4c27a489b7fcb782ecb442c381014db8af82e41c41fde8ca9317a7"
+    },
+    {
+      "case": "06-direct-validation/direct-first",
+      "paper_location": "Appendix B",
+      "source": "work/ace-full-checkpoint-20261008/production/inputfile",
+      "original_input_sha256": "359526fde38ffd4f5bd582ac24fe7796e6d4b715c7616c2a5135a799d4e41479",
+      "published_input_sha256": "5dd6b7443e3b4354c00e064daad86cc905c50ef882e25eab341f0fad77086b74",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "none",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "The completed direct-exchange trajectory consists of this initial 676-step segment and 3200 resumed steps. nt is the intended full duration; wall-time shutdown caused the split."
+    },
+    {
+      "case": "06-direct-validation/direct-resume",
+      "paper_location": "Appendix B",
+      "source": "work/ace-full-checkpoint-20261008/resume-recovered-20261008-133423/inputfile",
+      "original_input_sha256": "ad2b2262fb408811da57694021d66b2368b86c9ef894fdb5f0268824aa618133",
+      "published_input_sha256": "b95d9e2d258a9204063082e975016a36d2960229683533849654e16f08e28b55",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./checkpoint/",
+          "original_value_sha256": "4bee6e4e001b2ec5a0db1acbec57d8ebb597c523c0885e73156d94cdd9de96ac"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "none",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "Requires the RT checkpoint of direct-first; restart data are not distributed."
+    },
+    {
+      "case": "06-direct-validation/ace",
+      "paper_location": "Appendix B",
+      "source": "work/si-k444-paper-laser-20261007/ace/inputfile",
+      "original_input_sha256": "0ec13590230a3b7746fade7d69243193b49810df91e51662d565e55f876017ca",
+      "published_input_sha256": "866229f7a3cddf0587fe8a6f06a160160b4a4f2ff7b9f0ce826692c60d7ef465",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "strict",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "",
+      "historical_executable_sha256": "455351b1ab0384667f4eaed3d4a455c08951ad57834d51a3a9d0ed4f056aaf90"
+    },
+    {
+      "case": "07-linear-extrapolation/linear-K8",
+      "paper_location": "Appendix C",
+      "source": "work/ace-linear-vs-learned-20261008/linear-k8/inputfile",
+      "original_input_sha256": "9b0d0cd92954ec20adc5491559e3b2887a7e41d3b54536b0a88ff0ddb28b113d",
+      "published_input_sha256": "e4e4007a01e507c9d1ea93c43ddbbc1419b34d9b87a536936bd8181f54766842",
+      "path_changes": [
+        {
+          "parameter": "directory_read_data",
+          "replacement": "./gs-data/",
+          "original_value_sha256": "61e1b8c9631dfa43551af31fcb225f73dad300689806421b50f456d2adf83b48"
+        },
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "learned",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "Uses the separately compiled linear-extrapolation implementation, not the learned predictor. The namelist alone does not select this variant.",
+      "historical_executable_sha256": "c16b6dd6550b90058be258f052bf6099447b8e37d47f85ab438f6e49022f8170"
+    },
+    {
+      "case": "00-ground-state/mac-nk4",
+      "paper_location": "GS preparation for Figs. 1\u20133 and Appendix B/C",
+      "source": "work/hse-empty-state-support-20261005/gs32/inputfile",
+      "original_input_sha256": "5f9f22358f28bc78849faf937b978e211c69d815743c9a35ddffd9a2ed085d31",
+      "published_input_sha256": "b5b5f2d6a29985057c5c3a2d704e85f409fdb6cadbced5b3b8a9136d3b7d4ce7",
+      "path_changes": [
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 8,
+      "OpenMP_threads_per_rank": 1,
+      "nodes": null,
+      "factor_history": "none",
+      "SALMON_EXX_FFT_ORBITS": null,
+      "notes": "Original GS input; checkpoint/binary data excluded."
+    },
+    {
+      "case": "00-ground-state/fugaku-nk4",
+      "paper_location": "GS preparation for Nk4 symmetry benchmarks",
+      "source": "calc2026/fugaku-paper-benchmarks-63ab85f16-20261013-v2/dense-paper-results-20261015/results/dense-k16-20261014/learned-symmetry-explicit-software/gs/inputfile",
+      "original_input_sha256": "da5b3c6976ff81318fad99296d37cad1957a9779e1b66996d8cebc130aa6c010",
+      "published_input_sha256": "96565f36f70002332fa0854020019570ad600bd23875cb1158475ca10395d8e9",
+      "path_changes": [
+        {
+          "parameter": "file_pseudo(1)",
+          "replacement": "../../pseudo/Si_rps.dat"
+        }
+      ],
+      "MPI_ranks": 4,
+      "OpenMP_threads_per_rank": 12,
+      "nodes": 1,
+      "factor_history": "none",
+      "SALMON_EXX_FFT_ORBITS": 1,
+      "notes": "The campaign directory contains nk16 in its name, but the actual input k mesh is 4 cubed."
+    }
+  ],
+  "pseudo_sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c",
+  "pseudo_crosschecks": [
+    {
+      "case": "01-predictor/ace",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "01-predictor/learned-K2",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "01-predictor/learned-K4",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "01-predictor/learned-K8",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "01-predictor/learned-K12",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "01-predictor/learned-K16",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "02-timing/strict-off",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "02-timing/learned-off",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "04-optical/nk4",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "04-optical/nk8",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "06-direct-validation/direct-first",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "06-direct-validation/direct-resume",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "06-direct-validation/ace",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "07-linear-extrapolation/linear-K8",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "00-ground-state/mac-nk4",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    },
+    {
+      "case": "00-ground-state/fugaku-nk4",
+      "sha256": "8c51fbf4341de256a868ab446bdb3ed19eef1d1dcc3813cfe5214c07213b8c7c"
+    }
+  ],
+  "missing_files": []
+}
