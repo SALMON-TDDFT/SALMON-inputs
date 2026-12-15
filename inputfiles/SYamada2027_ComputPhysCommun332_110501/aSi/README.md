@@ -1,7 +1,7 @@
 # Amorphous Si, Pulse irradiation, DC-DFT & TDDFT
 
 - Publication information
-    - [1] S. Yamada and T. Otobe, "SALMON 2.3: Implementation of divide-and-conquer ground-state initialization for large-scale real-time TDDFT", arXiv:2606.21125
+    - [1] S. Yamada and T. Otobe, "SALMON 2.3: Implementation of divide-and-conquer ground-state initialization for large-scale real-time TDDFT", Comput. Phys. Commun. 332, 110501 (2027). DOI: 10.1016/j.cpc.2026.110501 (arXiv:2606.21125)
     
 - Version of SALMON
     - SALMON v.2.3.
