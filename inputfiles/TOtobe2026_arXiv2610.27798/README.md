@@ -64,6 +64,13 @@ Prepare a converged GS with the matching k mesh, shift convention, symmetry repr
 
 The direct-exchange record was interrupted by its recorded wall-time limit and resumed: the plotted trajectory uses 676 initial steps plus 3200 resumed steps. The archived `nt` remains the requested total of 3876. For a new uninterrupted calculation, adapt checkpoint locations and shutdown controls to the target machine.
 
+### Symmetry-operation file
+
+The original `symmetry/sym.dat` and the 32 operations preserving the
+z-polarized field are provided in [symmetry/](symmetry/). Copy the original
+file into each symmetry-enabled case directory before running. The
+[symmetry notes](symmetry/README.md) describe the file format and selection rule.
+
 ### Execution switches matter
 
 - `SALMON_FACTOR_HISTORY=strict`: conventional ACE without learned temporal prediction.
